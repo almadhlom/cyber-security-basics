@@ -68,6 +68,8 @@ Your Data
 
 This repository is a collection of resources and guides for cyber security basics. Browse the contents to learn more about specific topics.
 
+- [Digital Protection](digital-protection.md): practical steps for securing accounts, devices, files, and recovery after an incident.
+
 ---
 
 ## Additional Information
